@@ -1,13 +1,13 @@
 # documentation: https://foundryvtt.com/kb/
 # slogan: Foundry Virtual Tabletop is a self-hosted & modern roleplaying platform
-# category: media
+# category: games
 # tags: foundryvtt,foundry,vtt,ttrpg,roleplaying
 # logo: svgs/foundryvtt.png
 # port: 30000
 
 services:
   foundryvtt:
-    image: felddy/foundryvtt:release
+    image: felddy/foundryvtt:14.370.0
     expose:
     - 30000
     environment:

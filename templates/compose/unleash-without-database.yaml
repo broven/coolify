@@ -1,13 +1,13 @@
 # documentation: https://docs.getunleash.io
 # slogan: Open source feature flag management for enterprises.
-# category: productivity
+# category: devtools
 # tags: unleash,feature flags,feature toggles,ab testing,open source
 # logo: svgs/unleash.svg
 # port: 4242
 
 services:
   unleash:
-    image: 'unleashorg/unleash-server:latest'
+    image: 'unleashorg/unleash-server:8.3.1'
     environment:
       - SERVICE_URL_UNLEASH_4242
       - UNLEASH_URL=${SERVICE_URL_UNLEASH}
